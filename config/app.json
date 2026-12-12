@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Free Hero",
+  "packageName": "com.web2apk.freehero5c6r",
+  "orientation": "landscape",
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
